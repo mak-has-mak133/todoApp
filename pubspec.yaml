@@ -1,0 +1,43 @@
+name: my_app
+description: A clean architecture Flutter Todo app with Firebase.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase
+  firebase_core: ^4.6.0
+  firebase_auth: ^6.3.0
+  cloud_firestore: ^6.2.0
+
+  # State Management
+  flutter_bloc: ^9.1.1
+  bloc: ^9.2.0
+
+  # Dependency Injection
+  get_it: ^9.2.1
+
+  # Functional Programming
+  dartz: ^0.10.1
+
+  # Equatable
+  equatable: ^2.0.5
+
+  # UUID
+  uuid: ^4.4.0
+
+  # Google Sign In
+  google_sign_in: ^7.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
